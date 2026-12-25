@@ -943,3 +943,6 @@ Please share bug reports and feature requests through [GitHub issues](https://gi
 Pull requests are limited to repository collaborators; we do not accept pull requests from non-collaborators.
 See [CONTRIBUTING.md](./.github/CONTRIBUTING.md) for the contribution policy and development guide.
 For security vulnerabilities, follow [SECURITY.md](.github/SECURITY.md).
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L1 -->
